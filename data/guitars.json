@@ -218,6 +218,25 @@
         "/images/uploads/5882_697359024.webp"
       ],
       "sold": false
+    },
+    {
+      "brand": "Fender",
+      "model": "Blues Junior Lacquered Tweed",
+      "category": "Verstärker",
+      "condition": "Wie neu",
+      "year": 2019,
+      "price": 499,
+      "description": "\nFender Blues Junior Lacquered Tweed\nMade in Mexico 2019\nSehr Guter Zustand wenig genutzt !!\n\nSpecs:\nLeistung: 15 Watt Vollröhre (3x 12AX7 Vorstufe, 2x EL84 Endstufe)\nLautsprecher: 12\" Jensen C12N\nRegler: Volume, 3-Band-EQ (Treble, Bass, Middle), Master, Federhall (Reverb) & FAT-Boost\nZubehör: inkl. Netzkabel / Schutzhülle",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11.webp",
+        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.10.webp",
+        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.10 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11 (2).webp",
+        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11 (4).webp",
+        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.12 (1).webp"
+      ],
+      "sold": false
     }
   ]
 }
