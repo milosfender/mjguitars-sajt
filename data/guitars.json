@@ -200,6 +200,23 @@
         "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.12 (1).webp"
       ],
       "sold": true
+    },
+    {
+      "brand": "Peavey",
+      "model": "Bandit Red Stripe 112 80 Watt",
+      "category": "Verstärker",
+      "condition": "Gebraucht – sehr gut",
+      "year": 2001,
+      "price": 159,
+      "description": "\n\nTechnik: Transistor-Combo (analoge TransTube-Schaltung)\n\nLeistung: 80 W an 8 Ω (intern) / 100 W an 4 Ω (mit Zusatzbox)\n\nSpeaker: 1× 12\"\n\nKanäle: 2 (Clean & Lead) mit jeweils eigenem 3-Band-EQ und Voicing-Schaltern\n\nExtras: Echter Federhall, Presence, Resonance-Switch und T.Dynamics-Leistungsregler\n\nAnschlüsse: High/Low-Inputs, FX-Loop, Preamp Out/Power Amp In, Zusatzbox (8 Ω), Fußschalter\n\nGewicht: ca. 20,5 kg\n\ninkl. Fußschalter",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-12-09 at 17.31.50 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-09 at 17.31.50.webp",
+        "/images/uploads/WhatsApp Image 2026-12-09 at 17.31.51 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-09 at 17.31.51.webp",
+        "/images/uploads/WhatsApp Image 2026-12-09 at 17.31.51 (3).webp"
+      ],
+      "sold": false
     }
   ]
 }
