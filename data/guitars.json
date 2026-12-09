@@ -28,27 +28,6 @@
       "sold": false
     },
     {
-      "brand": "Ibanez",
-      "model": "RG350DXZ-WH",
-      "category": "E-Gitarre",
-      "condition": "Wie neu",
-      "year": 2018,
-      "price": 320,
-      "description": "Korpus aus Meranti, Wizard-III-Ahornhals mit Ahorngriffbrett, Edge-Zero-II-Tremolo, Quantum-Pickups (H-S-H). Made in Indonesia, inklusive Gigbag.",
-      "photos": [
-        "images/guitars/Ibanez RG350DXZ 2018/01.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/02.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/03.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/04.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/05.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/06.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/07.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/08.jpg",
-        "images/guitars/Ibanez RG350DXZ 2018/09.jpg"
-      ],
-      "sold": true
-    },
-    {
       "brand": "Mayones",
       "model": "Patriot Classic 4",
       "category": "E-Bass",
@@ -83,75 +62,6 @@
       "sold": false
     },
     {
-      "brand": "Spector",
-      "model": "NS Ethos 4 Super Faded Black Gloss",
-      "category": "E-Bass",
-      "condition": "Wie neu",
-      "year": 2021,
-      "price": 1199,
-      "description": "Neck-Thru-Bauweise mit Decke aus Pappel-Wurzelholz, Palisandergriffbrett, Aguilar-Tonabnehmer und aktivem 2-Band-EQ. Made in Korea, 34 Zoll Mensur.",
-      "photos": [
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/01.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/02.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/03.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/04.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/05.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/06.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/07.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/08.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/09.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/10.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/11.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/12.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/13.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/14.jpg",
-        "images/guitars/Spector NS Ethos 4 Super Faded Black Gloss E-Bass 2021/15.jpg"
-      ],
-      "sold": true
-    },
-    {
-      "brand": "Fender",
-      "model": "American  Standard Jazz Bass  DiMarzio Ultra Jazz Pickups",
-      "category": "E-Bass",
-      "condition": "Gebraucht – sehr gut",
-      "year": 2011,
-      "price": 1199,
-      "description": "Fender American Standard Jazz Bass Charcoal Frost\n\nMade in USA 2011\n\ninkl. Fender Case\n\nDiMarzio Ultra Jazz\n\nKorpus & Hals\n\nHolz: Erle\nProfil: Modern \"C\"\nGriffbrett: Ahorn\nRadius: 9.5\" (241 mm)\nSattel: 38,1 mm (1.5\")\nBünde: 20 Medium Jumbo\n\n\nHardware & Elektronik\n\nSteg: High Mass Vintage\nPickups: DiMarzio Ultra Jazz\nSchaltung: Passiv (Vol, Vol, Tone)\nLack: Dünnes Urethan-Finish",
-      "photos": [
-        "/images/uploads/IMG_6222.webp",
-        "/images/uploads/IMG_6221.webp",
-        "/images/uploads/IMG_6213.webp",
-        "/images/uploads/IMG_6214.webp",
-        "/images/uploads/IMG_6216.webp",
-        "/images/uploads/IMG_6217.webp",
-        "/images/uploads/IMG_6223.webp",
-        "/images/uploads/IMG_6224.webp",
-        "/images/uploads/IMG_6225.webp",
-        "/images/uploads/IMG_6219.webp"
-      ],
-      "sold": true
-    },
-    {
-      "brand": "Epiphone",
-      "model": "Les Paul Special II",
-      "category": "E-Gitarre",
-      "condition": "Wie neu",
-      "year": 2020,
-      "price": 130,
-      "description": "Neuwertig, super Anfänger Gitarre !\n\nInkl. Gigbag",
-      "photos": [
-        "/images/uploads/IMG_6469.webp",
-        "/images/uploads/IMG_6471.webp",
-        "/images/uploads/IMG_6472.webp",
-        "/images/uploads/IMG_6473.webp",
-        "/images/uploads/IMG_6474.webp",
-        "/images/uploads/IMG_6475.webp",
-        "/images/uploads/IMG_6476.webp",
-        "/images/uploads/IMG_6477.webp"
-      ],
-      "sold": true
-    },
-    {
       "brand": "Fender Stratocaster",
       "model": "40TH Anniversary",
       "category": "E-Gitarre",
@@ -181,25 +91,6 @@
         "/images/uploads/5882_697359024.webp"
       ],
       "sold": false
-    },
-    {
-      "brand": "Fender",
-      "model": "Blues Junior Lacquered Tweed",
-      "category": "Verstärker",
-      "condition": "Wie neu",
-      "year": 2019,
-      "price": 499,
-      "description": "\nFender Blues Junior Lacquered Tweed\nMade in Mexico 2019\nSehr Guter Zustand wenig genutzt !!\n\nSpecs:\nLeistung: 15 Watt Vollröhre (3x 12AX7 Vorstufe, 2x EL84 Endstufe)\nLautsprecher: 12\" Jensen C12N\nRegler: Volume, 3-Band-EQ (Treble, Bass, Middle), Master, Federhall (Reverb) & FAT-Boost\nZubehör: inkl. Netzkabel / Schutzhülle",
-      "photos": [
-        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11.webp",
-        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.10.webp",
-        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11 (1).webp",
-        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.10 (1).webp",
-        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11 (2).webp",
-        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.11 (4).webp",
-        "/images/uploads/WhatsApp Image 2026-11-30 at 14.05.12 (1).webp"
-      ],
-      "sold": true
     },
     {
       "brand": "Peavey",
