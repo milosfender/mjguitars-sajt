@@ -108,6 +108,26 @@
         "/images/uploads/WhatsApp Image 2026-12-09 at 17.31.51 (3).webp"
       ],
       "sold": false
+    },
+    {
+      "brand": "Ibanez",
+      "model": "AW247CE",
+      "category": "Westerngitarre",
+      "condition": "Gebraucht – sehr gut",
+      "year": 2024,
+      "price": 259,
+      "description": "Bauform: Dreadnought mit Cutaway\nDecke: massiv Okoume\nBoden und Zargen: Okoume\nHals: Nyatoh\nGriffbrett: Ovangkol\nweiße Dot Griffbretteinlagen\nMensur: 650 mm (25,6\")\nSattelbreite: 48 mm (1,89\")\nKnochensattel\n20 Bünde\nTonabnehmersystem: Ibanez T-Bar\nIbanez AEQ-TP2 Preamp mit integriertem Stimmgerät\nOvangkolsteg mit Knochenstegeinlage\nChrom DieCast Mechaniken mit 18:1 Übersetzung\nFinish: offenporig\nFarbe: Weathered Black",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.53.webp",
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.50.webp",
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.51 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.51 (2).webp",
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.52 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.52 (2).webp",
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.52.webp",
+        "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.52 (4).webp"
+      ],
+      "sold": false
     }
   ]
 }
