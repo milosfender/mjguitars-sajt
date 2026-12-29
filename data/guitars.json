@@ -1,33 +1,6 @@
 {
   "guitars": [
     {
-      "brand": "Fender",
-      "model": "American Stratocaster 60th Anniversary \"Diamond Anniversary\"",
-      "category": "E-Gitarre",
-      "condition": "Gebraucht – gut",
-      "year": 2006,
-      "price": 1150,
-      "description": "Made in USA, Erlenkorpus, Ahornhals, Palisandergriffbrett, drei Single-Coils, 3-Color Sunburst. Kleine Lackabplatzung am Korpusrand, auf den Fotos dokumentiert. Inklusive Original-Koffer.",
-      "photos": [
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/01.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/02.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/03.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/04.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/05.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/06.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/07.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/08.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/09.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/10.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/11.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/12.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/13.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/14.jpg",
-        "images/guitars/Fender Stratocaster 60 Diamond Anniversary MADE IN USA/15.jpg"
-      ],
-      "sold": true
-    },
-    {
       "brand": "Mayones",
       "model": "Patriot Classic 4",
       "category": "E-Bass",
@@ -58,24 +31,6 @@
         "images/guitars/Mayones Patriot Classic 4 2014 inkl. Koffer/20.jpg",
         "images/guitars/Mayones Patriot Classic 4 2014 inkl. Koffer/21.jpg",
         "images/guitars/Mayones Patriot Classic 4 2014 inkl. Koffer/22.jpg"
-      ],
-      "sold": false
-    },
-    {
-      "brand": "Fender Stratocaster",
-      "model": "40TH Anniversary",
-      "category": "E-Gitarre",
-      "condition": "Gebraucht – sehr gut",
-      "year": 1994,
-      "price": 1399,
-      "description": "Fender Stratocaster 40TH Anniversary  Midnight Blue\nMADE IN USA 1994\ninkl. Original Case und Zubehör\nKorpus & Hals\n\nKorpus. Erle (Alder) mit Hochglanz-Polyurethan-Lackierung.\nHals. Geschraubter Ahornhals (Maple) im „Modern C“-Profil mit 25,5\" (648 mm) Mensur.\nGriffbrett. Ahorn (Maple) mit 9,5\" (241 mm) Radius und Dot-Inlays.\nBünde & Sattel. 22 Medium-Jumbo-Bünde und 42,8 mm (1.6875\") Sattelbreite.\n\nElektronik & Hardware\nTonabnehmer. 3 × Fender American Standard Single-Coils (Alnico-Magnete, SSS-Konfiguration).\nSchaltung. 5-Wege-Schalter, 1 × Master Volume, 2 × Tone (inklusive TBX-Tone-Control für Mitte/Steg).\nBrücke. Fender American 2-Point Synchronized Tremolo mit Block-Stahlreitern.",
-      "photos": [
-        "/images/uploads/IMG_6423.webp",
-        "/images/uploads/IMG_6430.webp",
-        "/images/uploads/IMG_6431.webp",
-        "/images/uploads/IMG_6435.webp",
-        "/images/uploads/IMG_6436.webp",
-        "/images/uploads/IMG_6441.webp"
       ],
       "sold": false
     },
@@ -126,6 +81,24 @@
         "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.52 (2).webp",
         "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.52.webp",
         "/images/uploads/WhatsApp Image 2026-12-17 at 18.26.52 (4).webp"
+      ],
+      "sold": false
+    },
+    {
+      "brand": "Fender",
+      "model": "Stratocaster Standard Made in USA",
+      "category": "E-Gitarre",
+      "condition": "Gebraucht – gut",
+      "year": 2015,
+      "price": 999,
+      "description": "Fender USA Stratocaster – 100 % Originalteile (Hals 2015 / Body 2006–2008)\n\nMJ Guitars präsentiert eine top eingestellte Fender USA Stratocaster (Partscaster), komplett aufgebaut aus originalen amerikanischen Fender-Komponenten:\n\n\n\nHals: Original Fender American Standard USA (Baujahr 2015), Modern-\"C\"-Profil.\nBody, Elektronik & Hardware: Original Fender USA (American Series / Standard, Baujahr 2006–2008) inklusive originaler Pickups und 2-Punkt-Tremolo.\n\n\nZustand & Abwicklung:\n\nTechnisch einwandfrei, sauber eingestellt und sofort spielbereit",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.54 (4).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.55 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.55 (2).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.55 (3).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.55 (4).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.56.webp"
       ],
       "sold": false
     }
