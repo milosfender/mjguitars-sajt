@@ -110,6 +110,24 @@
         "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.54.webp"
       ],
       "sold": false
+    },
+    {
+      "brand": "Fender",
+      "model": "The Twin Red Knob 1988",
+      "category": "Verstärker",
+      "condition": "Gebraucht – gut",
+      "year": 1988,
+      "price": 499,
+      "description": "MJ Guitars bietet einen kultigen Fender „The Twin“ aus der gefragten Red-Knob-Ära (US-Fertigung in Lake Oswego, Oregon, ca. 1987–1990) zum Verkauf an.\n\nDer Verstärker überzeugt durch extrem druckvolle, glasklare Fender-Cleans, enorme Headroom-Reserven und eignet sich hervorragend als Pedal-Plattform.\n\nTechnische Daten:\nLeistung: 100 Watt Vollröhre (4x 6L6 Endstufe), umschaltbar auf 25 Watt (Low Power)\nSpeaker: 2x 12\" Fender Special Design Lautsprecher\nFeatures: 2 Kanäle (Clean & Overdrive, auch parallel nutzbar), Push/Pull-Potis, integrierter Federhall (Spring Reverb) und Effektweg (FX Loop)\nZustand & Service:\n\nVom Fachbetrieb geprüft, technisch einwandfrei und sofort einsatzbereit",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.58.webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.59 (3).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.58 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.59 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.59 (5).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.59 (7).webp"
+      ],
+      "sold": false
     }
   ]
 }
