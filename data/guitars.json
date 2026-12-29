@@ -35,19 +35,6 @@
       "sold": false
     },
     {
-      "brand": "NUX",
-      "model": "Amp Academy Pedal",
-      "category": "Effektpedal",
-      "condition": "Wie neu",
-      "year": 2026,
-      "price": 100,
-      "description": "Technische Daten\n\nModel: NUX Amp Academy NGS-6\nTyp: Amp-Modeler- und Cabinet-Simulator-Pedal\nPreamp-Modelle: 6 Röhrenamp-Typen (Fender Twin Reverb, Fender Deluxe Reverb, Vox AC30, Marshall Plexi, Marshall JCM800, Friedman BE-100)\nCab-Sim: 512 Samples IR, optional 1.024 Samples IR über Software\nEffekte: Compressor, Gate, Boost, Mod, Delay, Reverb\nRouting-Optionen: Amp In/Out, Line Out, DI Out, USB Audio\nInput: 1/4\" Mono-Klinke\nOutputs: 1/4\" Stereo-TRS (L/R), XLR DI Out, Kopfhörerausgang\nUSB Port: Für Firmware-Update, Editor-Software, USB-Audiointerface\nMIDI: In (über TRS-Adapter)\nBedienelemente: Gain, Master, Bass, Mid, Treble, Level, Mode-Schalter, Preset-Taster\nLeistungsanforderung: 9V DC, Center-Negative, mindestens 300 mA\nAbmessungen: 105 mm (B) × 115 mm (T) × 58 mm (H)\nGewicht: Ca. 440 g",
-      "photos": [
-        "/images/uploads/5882_697359024.webp"
-      ],
-      "sold": false
-    },
-    {
       "brand": "Peavey",
       "model": "Bandit Red Stripe 112 80 Watt",
       "category": "Verstärker",
@@ -99,6 +86,28 @@
         "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.55 (3).webp",
         "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.55 (4).webp",
         "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.56.webp"
+      ],
+      "sold": false
+    },
+    {
+      "brand": "Fender",
+      "model": "Stratocaster 1979 Made in USA",
+      "category": "E-Gitarre",
+      "condition": "Gebraucht – sehr gut",
+      "year": 1979,
+      "price": 1899,
+      "description": "Fender Stratocaster – Vintage USA ( 1979 SN: S975110)\n\nMJ Guitars präsentiert eine authentische Vintage Fender Stratocaster aus US-Fertigung (Fullerton, Kalifornien) aus der späten 70er-/frühen 80er-Ära. Ein charakterstarkes Original-Instrument mit typischem Late-70s-Vibe und großem Headstock.\n\nMerkmale & Ausstattung:\n\nHerkunft & Baujahr: Made in USA, ca. 1979–1981 (S9-Seriennummer auf dem Headstock)\nKonstruktion: Klassische 3-Punkt-Halsverschraubung mit Micro-Tilt-System und Bullet-Trussrod-Zugang an der Kopfplatte\n\nSound & Hardware: 3x Single-Coil-Pickups, 5-Wege-Schalter, synchronisiertes Vintage-Tremolo und originale F-Style-Mechaniken",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.51.webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.52 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.52.webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.53.webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.53 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.53 (2).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.53 (3).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.54 (1).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.54 (2).webp",
+        "/images/uploads/WhatsApp Image 2026-12-22 at 17.08.54.webp"
       ],
       "sold": false
     }
